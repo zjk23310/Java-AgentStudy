@@ -8,6 +8,7 @@ updated: 2026-11-27
 ---
 相关网址：
 [InnoDB存储引擎对MVCC的实现 | JavaGuide](https://javaguide.cn/database/mysql/innodb-implementation-of-mvcc.html)
+[MVCC与幻读关系解析 - DeepSeek](https://chat.deepseek.com/a/chat/s/487956d1-da06-4f75-a804-4154b764e903)
 相关笔记：
 
 
