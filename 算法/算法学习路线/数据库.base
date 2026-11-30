@@ -13,9 +13,7 @@ views:
       - 难度
     sort:
       - property: 复习时间
-        direction: ASC
-      - property: tags
-        direction: ASC
+        direction: DESC
       - property: 掌握
         direction: ASC
     columnSize:
