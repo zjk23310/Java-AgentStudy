@@ -3,7 +3,7 @@ views:
     name: 视图
     filters:
       and:
-        - file.inFolder("杂项/规划")
+        - file.inFolder("_规划")
         - file.ext != "base"
     order:
       - file.name
@@ -16,7 +16,7 @@ views:
     sort:
       - property: 最新复习时间
         direction: DESC
-      - property: 完成日期
+      - property: created
         direction: DESC
     columnSize:
       note.完成日期: 112

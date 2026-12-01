@@ -1,29 +1,23 @@
 {
   "items": [
     {
-      "type": "file",
-      "ctime": 1795438897504,
-      "path": "JAVA/项目和八股/java/JVM/_JVM总结.md",
-      "title": "JVM"
-    },
-    {
       "type": "group",
       "ctime": 1795442267237,
       "items": [
         {
           "type": "file",
           "ctime": 1795442273604,
-          "path": "JAVA/项目和八股/java/JVM/JVM垃圾回收.md"
+          "path": "JAVA/java/JVM/JVM垃圾回收.md"
         },
         {
           "type": "file",
           "ctime": 1795442526025,
-          "path": "杂项/规划/规划.base"
+          "path": "_规划/规划.base"
         },
         {
           "type": "file",
           "ctime": 1795937938127,
-          "path": "JAVA/项目和八股/数据库/MySQL/MySQL查询缓存.md"
+          "path": "数据库/MySQL/MySQL查询缓存.md"
         }
       ],
       "title": "TODO"
@@ -52,7 +46,7 @@
         {
           "type": "folder",
           "ctime": 1794897714481,
-          "path": "JAVA/项目和八股/java/JUC"
+          "path": "JAVA/java/JUC"
         },
         {
           "type": "folder",
@@ -62,17 +56,17 @@
         {
           "type": "file",
           "ctime": 1795672280060,
-          "path": "JAVA/项目和八股/数据库/MySQL/MySQL索引失效的情况.md"
+          "path": "数据库/MySQL/MySQL索引失效的情况.md"
         },
         {
           "type": "file",
           "ctime": 1795774806302,
-          "path": "JAVA/项目和八股/数据库/MySQL/InnoDB对MVCC的实现.md"
+          "path": "数据库/MySQL/InnoDB对MVCC的实现.md"
         },
         {
           "type": "file",
-          "ctime": 1795846918728,
-          "path": "算法/C++/C++常见的STL的使用方法.md"
+          "ctime": 1796110750773,
+          "path": "算法/算法学习路线/分类/贪心算法/_贪心算法总结.md"
         }
       ],
       "title": "复习"

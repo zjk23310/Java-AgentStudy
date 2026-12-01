@@ -69,7 +69,7 @@
 		{"id":"c28cc3330515ec53","type":"text","text":"重写buildMessage","x":-2480,"y":-350,"width":280,"height":50},
 		{"id":"f97537994f9541ff","type":"text","text":"重写payloadIentifier","x":-2480,"y":-300,"width":280,"height":50},
 		{"id":"60a0c66fe2caf3d5","type":"text","text":"重写taskDisplayName","x":-2480,"y":-250,"width":280,"height":50},
-		{"id":"968e99b80143dd38","type":"file","file":"JAVA/项目和八股/项目/面试项目/Interview/InterviewSessionService.md","x":-3955,"y":4460,"width":595,"height":680},
+		{"id":"968e99b80143dd38","type":"file","file":"JAVA/项目/面试项目/Interview/InterviewSessionService.md","x":-3955,"y":4460,"width":595,"height":680},
 		{"id":"ae5e27d46f91229c","type":"text","text":"findByRequestId\n根据RequestId查询会话","x":-3320,"y":3530,"width":262,"height":44},
 		{"id":"19a77076f3e4db21","type":"text","text":"generateQuestionsBySkill基于skill创建问题","x":-2400,"y":3744,"width":250,"height":60},
 		{"id":"ffb863b16b14845b","type":"text","text":"createInterviewRequest\n创建面试的请求\n包含：\n简历的文本内容\n题目数量\n简历Id（可选）\n是否强制创建新会话\nllm供应商\n面试主题Id\n难度\n自定义面试分类\nJD原文，职位描述\n创建请求幂等键（请求编号）（这里是前端连续点击创建，可以使用这个requestId找到之前的会话）","x":-5000,"y":4345,"width":250,"height":295},

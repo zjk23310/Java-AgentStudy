@@ -8,7 +8,7 @@
 一些知识没有将内容写死文件仓库中，可以结合AI和相关的网页插件等自己搜索学习，比如使用AI等网页实际上是打不开的，可以自己结合AI学习
 ### Java、基础与项目
 
-主要位于 [`JAVA/项目和八股`](JAVA/项目和八股/)：
+主要位于 ：
 
 - **Java 核心与运行机制**：JAVASE、JVM、JUC、数组与集合、Spring / Spring MVC。
 - **计算机基础**：计算机网络、TCP、URL 访问流程等。
@@ -16,11 +16,11 @@
 
 一些入口笔记：
 
-- [Java 基础常见面试题](JAVA/项目和八股/java/JAVASE/JAVA基础常见的面试题.md)
-- [线程池](JAVA/项目和八股/java/JUC/线程池.md) · [线程池参数](JAVA/项目和八股/java/JUC/线程池参数.md)
-- [JVM垃圾回收](JVM垃圾回收.md) · [垃圾回收器](JAVA/项目和八股/java/JVM/垃圾回收器.md)
-- [MySQL 常见面试题](JAVA/项目和八股/数据库/MySQL/MySQL常见面试题总结.md) · [MySQL 索引](JAVA/项目和八股/数据库/MySQL/MySQL索引.md)
-- [Redis GEO](JAVA/项目和八股/数据库/Redis/基于Redis的GEO功能.md) · [黑马点评复习](JAVA/项目和八股/项目/黑马点评/黑马点评复习.md)
+- [Java 基础常见面试题](JAVA基础常见的面试题.md)
+- [线程池](线程池.md) · [线程池参数](线程池参数.md)
+- [JVM垃圾回收](JVM垃圾回收.md) · [垃圾回收器](垃圾回收器.md)
+- [MySQL 常见面试题](MySQL常见面试题总结.md) · [MySQL 索引](MySQL索引.md)
+- [Redis GEO](基于Redis的GEO功能.md) · [黑马点评复习](黑马点评复习.md)
 
 ### 算法
 
