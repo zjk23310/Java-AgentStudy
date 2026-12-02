@@ -7,10 +7,10 @@ views:
         - file.ext != "base"
     order:
       - file.name
+      - 最新复习时间
       - created
       - deadLine
       - 完成日期
-      - 最新复习时间
       - 掌握
       - 进度
     sort:
