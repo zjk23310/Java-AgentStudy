@@ -1,8 +1,8 @@
 {
   "theme": "obsidian",
-  "accentColor": "#976bff",
+  "accentColor": "#02f7e7",
   "nativeMenus": false,
-  "cssTheme": "Border",
+  "cssTheme": "",
   "enabledCssSnippets": [],
   "interfaceFontFamily": "",
   "textFontFamily": "",

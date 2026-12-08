@@ -14,6 +14,8 @@ views:
       - 掌握
       - 进度
     sort:
+      - property: deadLine
+        direction: DESC
       - property: 最新复习时间
         direction: DESC
       - property: created
