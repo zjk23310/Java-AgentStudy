@@ -3,7 +3,9 @@
   "accentColor": "#02f7e7",
   "nativeMenus": false,
   "cssTheme": "",
-  "enabledCssSnippets": [],
+  "enabledCssSnippets": [
+    "RemNote-Dark"
+  ],
   "interfaceFontFamily": "",
   "textFontFamily": "",
   "baseFontSizeAction": true,

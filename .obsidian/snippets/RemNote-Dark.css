@@ -1,0 +1,161 @@
+/*
+ * RemNote Dark · Obsidian 默认主题
+ * 在「设置 → 外观 → CSS 样式代码片段」切换。仅作用于深色界面，不影响打印。
+ * 桌面端字号跟随 Obsidian 文字大小，16px × 1.25 = 20px。
+ */
+@media screen {
+  body.theme-dark {
+    /* 常用调整项 */
+    --rn-scale: 1.25;
+    --rn-width: 940px;
+    --rn-title-gap: clamp(44px, 10vh, 96px);
+    --rn-paper: #232329;
+    --rn-sidebar: #181818;
+    --rn-active: #34343c;
+    --rn-border: #36363f;
+
+    --background-primary: var(--rn-paper);
+    --background-primary-alt: #1d1d23;
+    --background-secondary: var(--rn-sidebar);
+    --background-secondary-alt: #202025;
+    --background-modifier-border: var(--rn-border);
+    --background-modifier-border-hover: #494954;
+    --background-modifier-hover: #ffffff0f;
+    --background-modifier-active-hover: var(--rn-active);
+    --divider-color: var(--rn-border);
+    --text-normal: #f4f4f4;
+    --text-muted: #bebec6;
+    --text-faint: #90909e;
+    --text-selection: #6389ee59;
+    --font-interface-theme: Inter, "Microsoft YaHei UI", "PingFang SC", "Noto Sans CJK SC";
+    --font-text-theme: Inter, "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC";
+
+    --titlebar-background: #1a2129;
+    --titlebar-background-focused: #1a2129;
+    --tab-container-background: #1a2129;
+    --tab-text-color-focused-active-current: #fff;
+    --tab-outline-color: transparent;
+    --file-header-font-size: 15px;
+    --file-header-border: 0;
+    --icon-color: #bebec6;
+    --icon-color-hover: #fff;
+    --status-bar-background: var(--rn-paper);
+    --status-bar-text-color: var(--text-faint);
+    --status-bar-border-width: 0;
+    --scrollbar-bg: transparent;
+    --scrollbar-thumb-bg: #bebec62b;
+    --scrollbar-active-thumb-bg: #bebec64d;
+  }
+
+  /* 文件树独立设置，避免加大 Git、搜索结果和设置列表的行高。 */
+  body.theme-dark .workspace-leaf-content[data-type="file-explorer"] {
+    --nav-item-size: 16px;
+    --nav-item-weight: 500;
+    --nav-item-weight-active: 600;
+    --nav-item-color: #bebec6;
+    --nav-item-color-active: #fff;
+    --nav-item-background-active: var(--rn-active);
+    --nav-item-radius: 8px;
+    --nav-item-padding: 8px 8px 8px 25px;
+    --nav-item-parent-padding: var(--nav-item-padding);
+    --nav-item-margin-bottom: 3px;
+    --nav-indentation-guide-color: #ffffff0d;
+  }
+
+  /* 顶层文件夹保留原折叠箭头，图标仅作装饰。 */
+  body.theme-dark .nav-files-container .nav-folder {
+    --rn-folder: #9260e2;
+  }
+  body.theme-dark .nav-files-container .nav-folder:nth-child(3n + 1) {
+    --rn-folder: #76cb56;
+  }
+  body.theme-dark .nav-files-container .nav-folder:nth-child(3n + 2) {
+    --rn-folder: #689cf4;
+  }
+  body.theme-dark .nav-files-container .nav-folder-title[data-path]:not([data-path*="/"])
+  > .nav-folder-title-content:not([contenteditable="true"])::before {
+    content: "";
+    display: inline-block;
+    vertical-align: -0.06em;
+    margin-inline-end: 0.65em;
+    width: 1em;
+    height: 0.9em;
+    border-radius: 3px;
+    background: linear-gradient(#fff6, transparent 28%, #0002 29%, transparent 100%), var(--rn-folder);
+    clip-path: polygon(0 0, 42% 0, 56% 15%, 100% 15%, 100% 100%, 0 100%);
+  }
+
+  body.theme-dark .workspace-sidedock-vault-profile {
+    --vault-profile-font-size: 16px;
+    --vault-profile-font-weight: 650;
+    --vault-profile-radius: 8px;
+    --vault-profile-color: #fff;
+  }
+  body.theme-dark .workspace-drawer-vault-switcher {
+    background-color: var(--rn-active);
+  }
+
+  /* 阅读、实时预览和源码模式，共用标题层级和行宽。 */
+  body.theme-dark .mod-root .workspace-leaf-content[data-type="markdown"] {
+    --file-line-width: var(--rn-width);
+    --line-height-normal: 1.5;
+    --p-spacing: 0.5em;
+    --list-spacing: 0.16em;
+    --heading-spacing: 1.4em;
+    --inline-title-color: #fff;
+    --inline-title-weight: 750;
+    --inline-title-size: 2em;
+    --inline-title-line-height: 1.25;
+    --inline-title-margin-bottom: var(--rn-title-gap);
+    --h1-size: 2em;
+    --h1-color: #ebebed;
+    --h1-weight: 730;
+    --h1-letter-spacing: -0.015em;
+    --h2-size: 1.5em;
+    --h3-size: 1.25em;
+    --h4-size: 1.1em;
+    --h5-size: 1em;
+    --h6-size: 0.95em;
+    --h6-color: var(--text-muted);
+    --link-color: #a5beff;
+    --link-color-hover: #d0deff;
+    --link-external-color: var(--link-color);
+    --link-external-color-hover: var(--link-color-hover);
+    --code-background: #1b1b21;
+    --code-normal: #e0e0e9;
+    --code-radius: 6px;
+    --blockquote-border-color: #67677b;
+    --hr-color: #41414c;
+    --list-marker-color: #9292a2;
+    --caret-color: #fff;
+  }
+
+  body.theme-dark:not(.is-mobile) .mod-root .workspace-leaf-content[data-type="markdown"] {
+    --font-preferred-size: calc(var(--font-text-size) * var(--rn-scale));
+    --file-margins: 24px clamp(24px, 3vw, 52px);
+  }
+
+  body.theme-dark .mod-root [data-type="markdown"] .view-content
+  :is(.markdown-source-view, .markdown-preview-view) {
+    font-weight: 500;
+  }
+
+  /* 属性区可见时缩短标题下方留白，空属性区不占空间。 */
+  body.theme-dark .mod-root :is(.markdown-source-view.is-live-preview, .markdown-preview-view).show-properties
+  .inline-title:has(+ .metadata-container:not([data-property-count="0"])) {
+    margin-block-end: 0.6em;
+  }
+
+  /* 开启行号时，为标题和属性预留与正文近似的行号宽度。 */
+  body.theme-dark:not(.is-mobile) .mod-root .cm-sizer:has(> .cm-contentContainer .cm-lineNumbers)
+  > :is(.inline-title, .metadata-container) {
+    margin-inline-start: calc(var(--file-folding-offset) + 18px);
+  }
+
+  @media (max-width: 760px) {
+    body.theme-dark {
+      --rn-scale: 1.1;
+      --rn-title-gap: 32px;
+    }
+  }
+}
