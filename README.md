@@ -18,7 +18,7 @@
 
 - [Java 基础常见面试题](JAVA基础常见的面试题.md)
 - [线程池](线程池.md) · [线程池参数](线程池参数.md)
-- [JVM垃圾回收](JVM垃圾回收.md) · [垃圾回收器](垃圾回收器.md)
+- JVM部分[[_JVM总结]]
 - [MySQL 常见面试题](MySQL常见面试题总结.md) · [MySQL 索引](MySQL索引.md)
 - [Redis GEO](基于Redis的GEO功能.md) · [黑马点评复习](黑马点评复习.md)
 

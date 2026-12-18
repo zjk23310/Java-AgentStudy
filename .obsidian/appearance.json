@@ -2,10 +2,8 @@
   "theme": "obsidian",
   "accentColor": "#02f7e7",
   "nativeMenus": false,
-  "cssTheme": "",
-  "enabledCssSnippets": [
-    "RemNote-Dark"
-  ],
+  "cssTheme": "Border",
+  "enabledCssSnippets": [],
   "interfaceFontFamily": "",
   "textFontFamily": "",
   "baseFontSizeAction": true,
