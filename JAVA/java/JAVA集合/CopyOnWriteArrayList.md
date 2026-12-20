@@ -4,11 +4,12 @@ tags:
 created: 2026-11-20
 updated: 2026-11-20
 掌握: unkown
-复习时间: 2026-11-20
+复习时间: 2026-12-19
 ---
 相关网址：
 [CopyOnWriteArrayList 源码分析 | JavaGuide](https://javaguide.cn/java/collection/copyonwritearraylist-source-code.html)
 [CopyOnWriteArrayList有更新操作 - DeepSeek](https://chat.deepseek.com/a/chat/s/73d3a42b-4e7e-472b-a641-0a60f8011c12)（（这里还挺好的，还解释一下迭代器之类的）
+[一些有关集合的题目](https://remnote.com/a/6b266d625116d3dc92a887d7)
 相关笔记：
 
 
