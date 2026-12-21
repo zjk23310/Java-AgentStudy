@@ -9,17 +9,17 @@
 ### Java、基础与项目
 主要入口笔记，你可以看到：
 Java学习部分：
-- Java基础：[Java基础](JAVA/java/JAVASE/_Java基础)
-- JVM部分：[JVM总结](JAVA/java/JVM/_JVM总结)
+- Java基础：[Java基础](JAVA/java/JAVASE/_Java基础.md)
+- JVM部分：[JVM总结](JAVA/java/JVM/_JVM总结.md)
 Python学习：
-- [Python知识](Agent/python/_Python)
+- [Python知识](Agent/python/_Python.md)
 ### 算法
 
-[算法总结](算法/_算法)收录 LeetCode 题解、数据结构和算法专题。可以从该导航页找到自己想要学习的算法。
+[算法总结](算法/_算法.md)收录 LeetCode 题解、数据结构和算法专题。可以从该导航页找到自己想要学习的算法。
 
 ### 其他
 
-- [`杂项/`](杂项/)：计算机操作记录，目前包含 [Git 命令](git命令.md)。
+- [`杂项/`](杂项/)：计算机操作记录，目前包含 [Git 命令](杂项/计算机操作相关/git相关/git命令.md)。
 - [`_Temp/`](%5FTemp/)：临时整理中的笔记和模板草稿。
 ## 使用方式
 
@@ -29,4 +29,4 @@ Python学习：
 
 ## 关于 Agent 内容
 
-想要了解Agent的相关内容可以查看文件：[Agent](Agent/_Agent)
+想要了解Agent的相关内容可以查看文件：[Agent](Agent/_Agent.md)
