@@ -8,6 +8,7 @@ updated:
 ---
 相关网址：
 [MySQL执行计划分析 | JavaGuide](https://javaguide.cn/database/mysql/mysql-query-execution-plan.html#%E5%A6%82%E4%BD%95%E8%8E%B7%E5%8F%96%E6%89%A7%E8%A1%8C%E8%AE%A1%E5%88%92)
+如果想要查看一些题目的话可以查看：[执行计划的一些题目](https://remnote.com/a/MySQL/6b30fd4526e5e7d341c3cbec)
 相关笔记：
 
 

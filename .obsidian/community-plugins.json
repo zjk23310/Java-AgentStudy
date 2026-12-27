@@ -7,5 +7,7 @@
   "obsidian-style-settings",
   "animated-cursor",
   "obsidian-minimal-settings",
-  "editing-toolbar"
+  "editing-toolbar",
+  "obsidian-linter",
+  "terminal"
 ]

@@ -7,3 +7,20 @@
 .obsidian/appearance.json
 /.obsidian/community-plugins.json
 /.obsidian/graph.json
+
+
+# Codex 本地缓存、会话和临时文件
+.codex/
+**/.codex/
+# claude
+.claude/
+
+# Codex 生成的临时工作目录
+.codex-worktrees/
+.codex-tmp/
+
+# skills
+/.agents/skills/
+/.codex/skills/
+/skills/
+/skill/
