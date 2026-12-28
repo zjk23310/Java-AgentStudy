@@ -38,6 +38,7 @@ p {
 ```html
 <link href="styles/style.css" rel="stylesheet" />
 ```
+虽然很大程度上都是AI写前端，或者说AI把所有的开发功能全部揽下，我们只负责感觉对不对，但是我觉得还是需要对知识充满敬畏之心，其实也并非敬畏......
 - `rel="stylesheet"` 告诉浏览器"这是一个样式表"
 - `href` 指定 CSS 文件的位置
 - 好处：一个 CSS 文件可以被多个页面共用，结构和样式分离，好维护
@@ -107,15 +108,16 @@ p {
 # 文本与字体样式
 文本相关的属性分两类：**字体样式**（用哪种字体、多大、粗细）和**文本布局样式**（行距、对齐）。
 
-| 属性 | 作用 | 示例 |
-| --- | --- | --- |
-| `color` | 文字颜色 | `color: #333;` |
-| `font-family` | 字体 | `font-family: Helvetica, Arial, sans-serif;` |
-| `font-size` | 字号，单位常用 px、em、rem、% | `font-size: 16px;` |
-| `font-weight` | 粗细 | `font-weight: bold;` |
-| `line-height` | 行高，正文 1.5~2 比较易读 | `line-height: 1.6;` |
-| `text-align` | 对齐方式 | `text-align: center;` |
-| `text-shadow` | 文字阴影 | `text-shadow: 2px 2px 2px gray;` |
+| 属性                     | 作用                  | 示例                                           |
+| ---------------------- | ------------------- | -------------------------------------------- |
+| `color`                | 文字颜色                | `color: #333;`                               |
+| `font-family`          | 字体                  | `font-family: Helvetica, Arial, sans-serif;` |
+| `font-size`            | 字号，单位常用 px、em、rem、% | `font-size: 16px;`                           |
+| `font-weight`          | 粗细                  | `font-weight: bold;`                         |
+| `line-height`          | 行高，正文 1.5~2 比较易读    | `line-height: 1.6;`                          |
+| `text-align`           | 对齐方式                | `text-align: center;`                        |
+| `text-shadow`          | 文字阴影                | `text-shadow: 2px 2px 2px gray;`             |
+| `text-decoration-style | 用于设置文本装饰线为点状线。      | text-decoration-style: dotted;               |
 
 - **字体栈**：多写几个备用字体，浏览器找不到第一个就用下一个，最后写 `sans-serif` 一类通用族兜底；带空格的字体名要加引号
 - 想给一段文字里的某几个字单独设样式，得先用 `<span>`、`<strong>` 等标签把它包起来
@@ -125,14 +127,15 @@ p {
 ```
 content（内容）→ padding（内边距）→ border（边框）→ margin（外边距）
 ```
-| 属性 | 作用 |
-| --- | --- |
-| `width` / `height` | 内容区域的宽高 |
-| `padding` | 内容和边框之间的空隙 |
-| `border` | 边框，如 `border: 1px solid black;` |
-| `margin` | 盒子与其他盒子之间的距离，`margin: 0 auto;` 可以水平居中 |
-| `background-color` | 内容与内边距下方的背景色 |
-| `display` | 元素的显示模式，决定它是块级、行内还是隐藏 |
+
+| 属性                 | 作用                                    |
+| ------------------ | ------------------------------------- |
+| `width` / `height` | 内容区域的宽高                               |
+| `padding`          | 内容和边框之间的空隙                            |
+| `border`           | 边框，如 `border: 1px solid black;`       |
+| `margin`           | 盒子与其他盒子之间的距离，`margin: 0 auto;` 可以水平居中 |
+| `background-color` | 内容与内边距下方的背景色                          |
+| `display`          | 元素的显示模式，决定它是块级、行内还是隐藏                 |
 
 - 默认 `box-sizing: content-box`，设置的 `width` 只算内容区；加 `box-sizing: border-box` 后，`width` 包含 padding 和 border，布局更好算
 
