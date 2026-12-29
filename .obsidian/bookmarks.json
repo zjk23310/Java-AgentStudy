@@ -1,75 +1,31 @@
 {
   "items": [
     {
-      "type": "group",
-      "ctime": 1795442267237,
-      "items": [
-        {
-          "type": "file",
-          "ctime": 1795442273604,
-          "path": "JAVA/java/JVM/JVM垃圾回收.md"
-        },
-        {
-          "type": "file",
-          "ctime": 1795442526025,
-          "path": "_规划/规划.base"
-        },
-        {
-          "type": "file",
-          "ctime": 1795937938127,
-          "path": "数据库/MySQL/MySQL查询缓存.md"
-        }
-      ],
-      "title": "TODO"
-    },
-    {
-      "type": "group",
-      "ctime": 1795447760182,
-      "items": [
-        {
-          "type": "file",
-          "ctime": 1795777284387,
-          "path": "前端Web/Web开发/RustFS和MinIO.md"
-        },
-        {
-          "type": "file",
-          "ctime": 1795777296379,
-          "path": "杂项/一些其他知识/Maven和Gradle.md"
-        }
-      ],
-      "title": "后续需要添加"
-    },
-    {
-      "type": "group",
-      "ctime": 1795447767680,
-      "items": [
-        {
-          "type": "folder",
-          "ctime": 1794897714481,
-          "path": "JAVA/java/JUC"
-        },
-        {
-          "type": "folder",
-          "ctime": 1795011521230,
-          "path": "算法/算法学习路线/分类/二叉树"
-        },
-        {
-          "type": "file",
-          "ctime": 1795672280060,
-          "path": "数据库/MySQL/MySQL索引失效的情况.md"
-        },
-        {
-          "type": "file",
-          "ctime": 1795774806302,
-          "path": "数据库/MySQL/InnoDB对MVCC的实现.md"
-        },
-        {
-          "type": "file",
-          "ctime": 1796110750773,
-          "path": "算法/算法学习路线/分类/贪心算法/_贪心算法总结.md"
-        }
-      ],
-      "title": "复习"
+      "type": "graph",
+      "ctime": 1798514260286,
+      "title": "不带反思的Graph",
+      "options": {
+        "collapse-filter": false,
+        "search": "-path: 杂项/每日反思  ",
+        "showTags": false,
+        "showAttachments": false,
+        "hideUnresolved": true,
+        "showOrphans": false,
+        "collapse-color-groups": true,
+        "colorGroups": [],
+        "collapse-display": true,
+        "showArrow": false,
+        "textFadeMultiplier": 0,
+        "nodeSizeMultiplier": 1.00936261903107,
+        "lineSizeMultiplier": 1,
+        "collapse-forces": false,
+        "centerStrength": 0.518713248970312,
+        "repelStrength": 12.1599758070613,
+        "linkStrength": 0.940050377833753,
+        "linkDistance": 52,
+        "scale": 0.3142345610342637,
+        "close": true
+      }
     }
   ]
 }

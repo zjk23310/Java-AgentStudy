@@ -1,6 +1,8 @@
 ---
 summary: HTML 文档的基本结构、常用标签、属性和语义化写法
-tags: [HTML, Web, 前端基础]
+tags:
+  - HTML
+  - Web
 created: 2026-12-28
 updated: 2026-12-28
 ---

@@ -1,6 +1,6 @@
 {
-  "collapse-filter": true,
-  "search": "",
+  "collapse-filter": false,
+  "search": "-path: 杂项/每日反思  ",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": true,
@@ -10,13 +10,13 @@
   "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": 0,
-  "nodeSizeMultiplier": 1.00936261903107,
+  "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
   "collapse-forces": false,
   "centerStrength": 0.518713248970312,
-  "repelStrength": 12.1599758070613,
-  "linkStrength": 0.940050377833753,
-  "linkDistance": 52,
-  "scale": 0.16956633771296387,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.4277707680574025,
   "close": true
 }

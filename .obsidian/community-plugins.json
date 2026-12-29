@@ -1,12 +1,12 @@
 [
   "tag-wrangler",
-  "recent-files-obsidian",
   "obsidian-git",
   "calendar-heatmap",
   "templater-obsidian",
   "obsidian-style-settings",
-  "animated-cursor",
-  "obsidian-minimal-settings",
   "editing-toolbar",
-  "obsidian-linter"
+  "homepage",
+  "dataview",
+  "dynamic-outline",
+  "note-toolbar"
 ]
